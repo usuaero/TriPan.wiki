@@ -1,1 +1,1 @@
-[Home](Home) | [Installation](Installation) | [Support](Support)
+[Home](Home)
